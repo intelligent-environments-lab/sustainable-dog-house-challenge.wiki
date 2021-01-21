@@ -20,4 +20,4 @@
 
 ### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates)
 
-### [Judges]()
+### [Judges](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Judges)
