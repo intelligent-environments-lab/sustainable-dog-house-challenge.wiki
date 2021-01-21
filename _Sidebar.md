@@ -1,6 +1,6 @@
 ## SDHC
 
-### [What is the Sustainable Dog House Challenge?]()
+### [What is the Sustainable Dog House Challenge?](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/What-is-the-Sustainable-Dog-House-Challenge%3F/_edit)
 
 ## SDHC Competition Information
 
