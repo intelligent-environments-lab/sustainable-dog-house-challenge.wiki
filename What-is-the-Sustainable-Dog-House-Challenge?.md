@@ -12,8 +12,6 @@ The competition is held in early April of the Spring semester where students dis
 - **Healthy**: Are the materials off-gassing any harmful substances? Is there mold growing on the recycled materials? Are the materials safe for the dog if they were to bite/lick the materials?
 - **Innovation**: Did students grab recylced wood only or did they go above and beyond to source more unique materials? Are there any other features like solar panels, rain-water collectors, etc. that where incorporated into the design?
 
-If you want to learn more, head over to the [Wiki pages](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki) or feel free to explore the folders in this repository. 
-
 ## How do I participate?
 The event is open to all students in the Civil, Architectural, and Environmental Engineering (CAEE) department at UT Austin. If you are interested in participating, please attend one of the info sessions at the start of the Spring semester. 
 
