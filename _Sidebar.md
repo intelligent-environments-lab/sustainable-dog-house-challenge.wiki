@@ -1,23 +1,23 @@
-# SDHC
+## SDHC
 
-## [What is the Sustainable Dog House Challenge?]
+### [What is the Sustainable Dog House Challenge?]()
 
-# SDHC Competition Information
+## SDHC Competition Information
 
-## [General]()
+### [General]()
 
-## [Categories]()
+### [Categories]()
 
-## [Past Winners]()
+### [Past Winners]()
 
-# SDHC _Virtual_ Competition Particulars
+## SDHC _Virtual_ Competition Particulars
 
-## [General Information]()
+### [General Information]()
 
-## [Categories]()
+### [Categories]()
 
-# Current Competition Information
+## Current Competition Information
 
-## [Important Dates]()
+### [Important Dates]()
 
-## [Judges]()
+### [Judges]()
