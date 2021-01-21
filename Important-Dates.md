@@ -18,6 +18,11 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Where**: _meeting link to come_  <br>
 **What**: Second information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
+## February 2021 - SketchUp Training Session
+**Time**: _TBD_ <br>
+**Where**: _meeting link to come_  <br>
+**What**: Come learn from UT's own Dr. Gregory Brooks about the basics of SketchUp. After this session, you should be primed to tackle the majority of your design.
+
 ## April 7th, 2021 - Competition Day
 **Time**: 2:00 pm - 5:00 pm CST <br>
 **Where**: _meeting link to come_  <br>
