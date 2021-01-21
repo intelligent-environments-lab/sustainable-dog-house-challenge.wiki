@@ -23,6 +23,11 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Where**: _meeting link to come_  <br>
 **What**: Come learn from UT's own Dr. Gregory Brooks about the basics of SketchUp. After this session, you should be primed to tackle the majority of your design.
 
+## February 2021 - Rhino Training Session
+**Time**: _TBD_ <br>
+**Where**: _meeting link to come_  <br>
+**What**: Come learn from Martin [], who has been TAing for the ARE Design Course for a few semesters, about navigating through Rhino.
+
 ## April 7th, 2021 - Competition Day
 **Time**: 2:00 pm - 5:00 pm CST <br>
 **Where**: _meeting link to come_  <br>
