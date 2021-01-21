@@ -3,10 +3,20 @@ This page highlights the important dates relevant to the current competition.
 # 5th Annual Sustainable Dog House Challenge
 The 5th installment of the SDHC takes place during the 2020-2021 academic year and will be entirely _virtual_. Listed below are some important dates:
 
-## Week of January 25th - Class Announcements
+## Week of January 25th, 2021 - Class Announcements
 **Time**: Varies <br>
 **Where**: See you in class!  <br>
-**What**: 
+**What**: We will be "going around" to classes to whet your appetite about the SDHC! 
+
+## February 2nd, 2021 - Information Session 1
+**Time**: 11:00 am - 12:00 pm <br>
+**Where**: _meeting link to come_  <br>
+**What**: First information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
+
+## February 5th, 2021 - Information Session 2
+**Time**: 12:00 pm - 12:45 pm CST <br>
+**Where**: _meeting link to come_  <br>
+**What**: Second information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
 ## April 7th, 2021 - Competition Day
 **Time**: 2:00 pm - 5:00 pm CST <br>
