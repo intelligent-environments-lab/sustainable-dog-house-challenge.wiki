@@ -1,0 +1,1 @@
+Designs in the SDHC are judged on a few main categories, each of which has its own set of criteria.
