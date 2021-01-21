@@ -18,6 +18,6 @@
 
 ## Current Competition Information
 
-### [Important Dates]()
+### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates)
 
 ### [Judges]()
