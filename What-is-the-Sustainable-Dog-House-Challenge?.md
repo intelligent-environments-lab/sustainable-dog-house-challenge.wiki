@@ -1,4 +1,3 @@
-# UT Austin Sustainable Dog House Challenge
 The Sustainable Dog House Challenge (SDHC) was started at the University of Texas at Austin in 2016 by Dr. Richard L. Corsi, the department chair at the time. Dr. Corsi combined his love of dogs, passion for sustainability, and ideals from the department to bring students this challenge.
 
 ## What is the SDHC?
