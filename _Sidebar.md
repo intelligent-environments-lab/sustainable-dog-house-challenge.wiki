@@ -8,7 +8,7 @@
 
 ### [Categories](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Categories)
 
-### [Past Winners]()
+### [Past Winners](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Past-Winners)
 
 ## SDHC _Virtual_ Competition Particulars
 
