@@ -1,0 +1,1 @@
+Due to the COVID-19 pandemic, the 5th Annual Sustainable Dog House Challenge was changed to an online format.
