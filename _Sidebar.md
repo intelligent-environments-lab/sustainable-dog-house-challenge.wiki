@@ -14,7 +14,7 @@
 
 ### [General Information](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Virtual-Sustainable-Dog-House-Challenge)
 
-### [Categories]()
+### [Categories](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Categories-for-Virtual-SDHC)
 
 ## Current Competition Information
 
