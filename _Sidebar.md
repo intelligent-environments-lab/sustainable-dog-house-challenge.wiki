@@ -6,7 +6,7 @@
 
 ### [General]()
 
-### [Categories]()
+### [Categories](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Categories)
 
 ### [Past Winners]()
 
