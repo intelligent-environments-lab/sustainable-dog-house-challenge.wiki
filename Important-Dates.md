@@ -9,7 +9,7 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **What**: We will be "going around" to classes to whet your appetite about the SDHC! 
 
 ## February 2nd, 2021 - Information Session 1
-**Time**: 11:00 am - 12:00 pm <br>
+**Time**: 11:00 am - 11:45 am <br>
 **Where**: _meeting link to come_  <br>
 **What**: First information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
