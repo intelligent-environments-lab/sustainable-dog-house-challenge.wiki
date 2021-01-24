@@ -1,1 +1,1 @@
-Any questions? Please contact Hagen Fritz at hagenfritz@utexas.edu.
+Any questions? Please contact Hagen Fritz at hagenfritz@utexas.edu or create an issue [here](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/issues) and we will get to it ASAP!
