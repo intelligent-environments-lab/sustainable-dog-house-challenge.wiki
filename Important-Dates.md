@@ -10,12 +10,12 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 
 ## February 2nd, 2021 - Information Session 1
 **Time**: 11:00 am - 11:45 am <br>
-**Where**: _meeting link to come_  <br>
+**Where**: https://utexas.zoom.us/j/93864746118  <br>
 **What**: First information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
 ## February 5th, 2021 - Information Session 2
 **Time**: 12:00 pm - 12:45 pm CST <br>
-**Where**: _meeting link to come_  <br>
+**Where**: https://utexas.zoom.us/j/94908098575  <br>
 **What**: Second information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
 ## February 2021 - SketchUp Training Session
