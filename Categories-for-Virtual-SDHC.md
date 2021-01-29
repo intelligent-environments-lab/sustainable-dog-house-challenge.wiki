@@ -10,10 +10,10 @@ The categories for the virtual SDHC are similar to those of the physical competi
 # 1. Sustainability
 "Sustainable" is in the name of the competition so naturally, this category is weighted heavily toward your final score. Challengers should be keeping sustainability in mind for every decision they make towards designing their dog house. There are two main subcategories within sustainability:
 
-## Material Selection
+### Material Selection
 For the physical competition, students are given no budget for materials so designers in the virtual competition should keep this in mind; using expensive, treated, or "rare" materials should be avoided. Instead, opt for materials that could easily be salvaged like commonly recycled materials or typical soft/hardwoods used in construction, furniture, etc. 
 
-## Green Features
+### Green Features
 While recycled materials are the main way to make your dog house sustainable, adding green features into your design will help improve your score. Some good features that you might consider include green roofs, roof gardens, rainwater collectors, and solar-powered devices (be careful not to go overboard though). 
 
 # 2. Structure
