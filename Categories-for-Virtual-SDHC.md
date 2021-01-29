@@ -7,7 +7,7 @@ The categories for the virtual SDHC are similar to those of the physical competi
 5. Healthy
 6. Presentation
 
-# Sustainability
+# 1. Sustainability
 "Sustainable" is in the name of the competition so naturally, this category is weighted heavily toward your final score. Challengers should be keeping sustainability in mind for every decision they make towards designing their dog house. There are two main subcategories within sustainability:
 
 ## Material Selection
@@ -16,7 +16,7 @@ For the physical competition, students are given no budget for materials so desi
 ## Green Features
 While recycled materials are the main way to make your dog house sustainable, adding green features into your design will help improve your score. Some good features that you might consider include green roofs, roof gardens, rainwater collectors, and solar-powered devices (be careful not to go overboard though). 
 
-# Structure
+# 2. Structure
 Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun. More about the subcategories is below:
 
 ## Strength
@@ -28,7 +28,7 @@ Dog houses should be designed for outside conditions and thus should be able to 
 ## Viability
 Using design software can make creating a dog house easier, but can be a double-edged sword. Make sure that the dog house you design could actually be created and created in a semester's time. 
 
-# Comfort
+# 3. Comfort
 The dog should be comfortable inside your design - think of the dog house as more of a home and less of a shelter. While it is enough to have a floor, four walls, and a roof, you can gain extra points by considering more about the dog's comfort. A few subcategories include:
 
 ## Sharp Objects
@@ -40,13 +40,13 @@ Especially in Texas, the heat can be excessive. Now imagine you're covered in fu
 ## Shelter
 The goal of the physical competition is to donate (if you choose) the dog houses you design and build to local animal shelters. Unfortunately, the shelters turn away dog houses that do not meet basic requirements. Make sure your dog house is a shelter (floor, four walls, and a ceiling) and is _raised_, meaning the floor is at least 4 inches above grade. 
 
-# Creativity
+# 4. Creativity
 The benefit of a virtual challenge is that you are not limited by what you can find in the real world. In a physical competition, you might have a great idea that requires you to find a specific item, but finding that item might prove challenging. In a virtual space, you can _create_ that item instead. Again, be careful not to get carried away - the likelihood that you find a full-scale solar panel lying around Austin is low. 
 
-# Healthy
+# 5. Healthy
 Using recycled materials is a great way to reduce waste, but can sometimes lead to using materials that might be unhealthy for the dog to be near. You also have to consider that dogs will lick, bite, and eat things that [most] humans would not. Make sure that the materials you use and any additional, creative features you include do not put the dog's health at risk. 
 
-# Presentation
+# 6. Presentation
 The final step of the scientific method is communicating your results which is what you must do for the judges. Another way that we will be leveraging the virtual format is to have you _pre-record_ your presentation. Videos will be **due a day prior to the competition**. This way anyone who is interested can tune into your video before the day of the event and then follow-up with any questions they might have during the actual competition. The videos will also remain live for a time after the competition and used in future information sessions to give future competitors an idea of what successful designs look like.
 
 The video presentation should target each of the categories/subcategories listed above in addition to topics such as:
