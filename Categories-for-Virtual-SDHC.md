@@ -19,25 +19,25 @@ While recycled materials are the main way to make your dog house sustainable, ad
 # 2. Structure
 Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun. More about the subcategories is below:
 
-## Strength
+### Strength
 The main structure of the dog house should be sound and reinforced to withstand the dog itself and the occasional falling limb. Dog houses should also be secure and not top-heavy or easy to knock over.
 
-## Durability
+### Durability
 Dog houses should be designed for outside conditions and thus should be able to withstand the elements. Roofs should provide shelter from rain and the occasional snow (remember just a few weeks ago?). Walls should be able to protect dogs from strong wind. Materials should be able to last under the hot, Texas sun. 
 
-## Viability
+### Viability
 Using design software can make creating a dog house easier, but can be a double-edged sword. Make sure that the dog house you design could actually be created and created in a semester's time. 
 
 # 3. Comfort
 The dog should be comfortable inside your design - think of the dog house as more of a home and less of a shelter. While it is enough to have a floor, four walls, and a roof, you can gain extra points by considering more about the dog's comfort. A few subcategories include:
 
-## Sharp Objects
+### Sharp Objects
 While you won't be building the dog house, you should still make sure that hardware like nails and screws would likely not be exposed - consider your material thickness and how easy it would be to fit materials together. Some materials like metal decking and even wood can have sharp edges that might be best to round off.
 
-## Climate "Control"
+### Climate "Control"
 Especially in Texas, the heat can be excessive. Now imagine you're covered in fur and _have_ to stay outside in 90+ degree weather all day. Your dog house should include some level of cross-flow and/or ventilation. While it is easy to focus on the heat in Texas, don't neglect cold weather either. You should try to include some level of insulation even if it is just a blanket you staple to the floor/walls, or it is something more advanced.
 
-## Shelter
+### Shelter
 The goal of the physical competition is to donate (if you choose) the dog houses you design and build to local animal shelters. Unfortunately, the shelters turn away dog houses that do not meet basic requirements. Make sure your dog house is a shelter (floor, four walls, and a ceiling) and is _raised_, meaning the floor is at least 4 inches above grade. 
 
 # 4. Creativity
