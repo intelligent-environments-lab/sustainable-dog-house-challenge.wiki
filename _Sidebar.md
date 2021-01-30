@@ -4,7 +4,7 @@
 
 ## SDHC Competition Information
 
-### [General]()
+### [General Information]()
 
 ### [Rules](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Rules-for-Virtual-Challenge)
 
