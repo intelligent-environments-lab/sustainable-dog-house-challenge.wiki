@@ -1,6 +1,6 @@
 The Sustainable Dog House Challenge (SDHC) was started at the University of Texas at Austin in 2016 by Dr. Richard L. Corsi, the department chair at the time. Dr. Corsi combined his love of dogs, passion for sustainability, and ideals from the department to bring students this challenge.
 
-<img src="https://github.com/intelligent-environments-lab/utx000/blob/master/images/beacons/ut1000_beacon_header.png" alt="BB1" align="center" width="960"/><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/corsi_promo_banner.jpeg" alt="BB1" align="center" width="960"/><br>
 
 ## What is the SDHC?
 The purpose of the SDHC is to bring students together so they can learn about sustainable design. Students are tasked with scavenging materials from around the greater-Austin area to build a physical model that can safely and comfortably house a medium-sized dog at a minimum. The more creative that students can re-purpose materials, the better and in the competition's history we have seen students build houses from old canoes, busted dumpsters, and even lightweight concrete with recycled materials as the aggregate. 
