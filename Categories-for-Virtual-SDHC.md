@@ -5,7 +5,8 @@ The categories for the virtual SDHC are similar to those of the physical competi
 3. Comfort
 4. Creativity
 5. Healthy
-6. Presentation
+6. Software
+7. Presentation
 
 # 1. Sustainability
 "Sustainable" is in the name of the competition so naturally, this category is weighted heavily toward your final score. Challengers should be keeping sustainability in mind for every decision they make towards designing their dog house. There are two main subcategories within sustainability:
@@ -46,7 +47,10 @@ The benefit of a virtual challenge is that you are not limited by what you can f
 # 5. Healthy
 Using recycled materials is a great way to reduce waste, but can sometimes lead to using materials that might be unhealthy for the dog to be near. You also have to consider that dogs will lick, bite, and eat things that [most] humans would not. Make sure that the materials you use and any additional, creative features you include do not put the dog's health at risk. 
 
-# 6. Presentation
+# 6. Software
+This category can be thought of similarly to the Craftsmanship category for the physical competition. In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming parts, using layers, and making sure your assets are aligned properly are ways that you can illustrate to the judges that your team took the time to make a well-polished, final project that is easy for others to open and use. Strong organization of your design and attention to detail will also make working on the design easier for you and your teammates and reduce any chances for error. 
+
+# 7. Presentation
 The final step of the scientific method is communicating your results which is what you must do for the judges. Another way that we will be leveraging the virtual format is to have you _pre-record_ your presentation. Videos will be **due a day prior to the competition**. This way anyone who is interested can tune into your video before the day of the event and then follow-up with any questions they might have during the actual competition. The videos will also remain live for a time after the competition and used in future information sessions to give future competitors an idea of what successful designs look like.
 
 The video presentation should target each of the categories/subcategories listed above in addition to topics such as:
