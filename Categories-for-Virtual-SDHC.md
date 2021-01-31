@@ -18,9 +18,9 @@ For the physical competition, students are given no budget for materials so desi
 While recycled materials are the main way to make your dog house sustainable, adding green features into your design will help improve your score. Some good features that you might consider include green roofs, roof gardens, rainwater collectors, and solar-powered devices (be careful not to go overboard though). 
 
 # 2. Structure
-![structure](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/structure_judging_2_banner.jpeg)
-
 Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun. More about the subcategories is below:
+
+![structure](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/structure_judging_2_banner.jpeg)
 
 ### Strength
 The main structure of the dog house should be sound and reinforced to withstand the dog itself and the occasional falling limb. Dog houses should also be secure and not top-heavy or easy to knock over.
