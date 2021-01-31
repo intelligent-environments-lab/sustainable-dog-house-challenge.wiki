@@ -18,6 +18,8 @@ For the physical competition, students are given no budget for materials so desi
 While recycled materials are the main way to make your dog house sustainable, adding green features into your design will help improve your score. Some good features that you might consider include green roofs, roof gardens, rainwater collectors, and solar-powered devices (be careful not to go overboard though). 
 
 # 2. Structure
+![structure](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/structure_judging_2_banner.jpeg)
+
 Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun. More about the subcategories is below:
 
 ### Strength
@@ -30,6 +32,7 @@ Dog houses should be designed for outside conditions and thus should be able to 
 Using design software can make creating a dog house easier, but can be a double-edged sword. Make sure that the dog house you design could actually be created and created in a semester's time. 
 
 # 3. Comfort
+![comfort](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/promo_3_cropped.jpeg)
 The dog should be comfortable inside your design - think of the dog house as more of a home and less of a shelter. While it is enough to have a floor, four walls, and a roof, you can gain extra points by considering more about the dog's comfort. A few subcategories include:
 
 ### Sharp Objects
@@ -42,9 +45,11 @@ Especially in Texas, the heat can be excessive. Now imagine you're covered in fu
 The goal of the physical competition is to donate (if you choose) the dog houses you design and build to local animal shelters. Unfortunately, the shelters turn away dog houses that do not meet basic requirements. Make sure your dog house is a shelter (floor, four walls, and a ceiling) and is _raised_, meaning the floor is at least 4 inches above grade. 
 
 # 4. Creativity
+![creativity](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/creativity_judging_1_banner.jpeg)
 The benefit of a virtual challenge is that you are not limited by what you can find in the real world. In a physical competition, you might have a great idea that requires you to find a specific item, but finding that item might prove challenging. In a virtual space, you can _create_ that item instead. Again, be careful not to get carried away - the likelihood that you find a full-scale solar panel lying around Austin is low. 
 
 # 5. Healthy
+![healthy](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/healthy_judging_1_banner.jpeg)
 Using recycled materials is a great way to reduce waste, but can sometimes lead to using materials that might be unhealthy for the dog to be near. You also have to consider that dogs will lick, bite, and eat things that [most] humans would not. Make sure that the materials you use and any additional, creative features you include do not put the dog's health at risk. 
 
 # 6. Software
