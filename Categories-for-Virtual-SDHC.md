@@ -18,7 +18,7 @@ For the physical competition, students are given no budget for materials so desi
 While recycled materials are the main way to make your dog house sustainable, adding green features into your design will help improve your score. Some good features that you might consider include green roofs, roof gardens, rainwater collectors, and solar-powered devices (be careful not to go overboard though). 
 
 # 2. Structure
-Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun. More about the subcategories is below:
+Structure refers to the strength, durability, and viability of your design. Dog houses must be able to withstand falling limbs and the elements like rain, wind, and sun.
 
 ![structure](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/structure_judging_2_banner.jpeg)
 
@@ -32,8 +32,9 @@ Dog houses should be designed for outside conditions and thus should be able to 
 Using design software can make creating a dog house easier, but can be a double-edged sword. Make sure that the dog house you design could actually be created and created in a semester's time. 
 
 # 3. Comfort
+The dog should be comfortable inside your design - think of the dog house as more of a home and less of a shelter. While it is enough to have a floor, four walls, and a roof, you can gain extra points by considering more about the dog's comfort.
+
 ![comfort](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/promo_3_cropped.jpeg)
-The dog should be comfortable inside your design - think of the dog house as more of a home and less of a shelter. While it is enough to have a floor, four walls, and a roof, you can gain extra points by considering more about the dog's comfort. A few subcategories include:
 
 ### Sharp Objects
 While you won't be building the dog house, you should still make sure that hardware like nails and screws would likely not be exposed - consider your material thickness and how easy it would be to fit materials together. Some materials like metal decking and even wood can have sharp edges that might be best to round off.
@@ -45,12 +46,20 @@ Especially in Texas, the heat can be excessive. Now imagine you're covered in fu
 The goal of the physical competition is to donate (if you choose) the dog houses you design and build to local animal shelters. Unfortunately, the shelters turn away dog houses that do not meet basic requirements. Make sure your dog house is a shelter (floor, four walls, and a ceiling) and is _raised_, meaning the floor is at least 4 inches above grade. 
 
 # 4. Creativity
-![creativity](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/creativity_judging_1_banner.jpeg)
 The benefit of a virtual challenge is that you are not limited by what you can find in the real world. In a physical competition, you might have a great idea that requires you to find a specific item, but finding that item might prove challenging. In a virtual space, you can _create_ that item instead. Again, be careful not to get carried away - the likelihood that you find a full-scale solar panel lying around Austin is low. 
 
+![creativity](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/creativity_judging_1_banner.jpeg)
+
 # 5. Healthy
+The dog house you design should be made so there is no threat to the dog's health through means of exposure to the materials and paints/varnishes.
+
 ![healthy](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/healthy_judging_1_banner.jpeg)
+
+### Material Selection (again)
 Using recycled materials is a great way to reduce waste, but can sometimes lead to using materials that might be unhealthy for the dog to be near. You also have to consider that dogs will lick, bite, and eat things that [most] humans would not. Make sure that the materials you use and any additional, creative features you include do not put the dog's health at risk. 
+
+### Paints, Varnishes, and other Applications
+Dr. Liljestrand will be the first to tell you that you should never paint a newborn baby's room because the compounds that are off-gassed from the paint are potentially harmful. The same can be said for dogs. While you might be tempted to apply paints/varnishes to the final design, you might opt for a more "natural" design or at least make sure that the products you choose are _absolutely_ safe. 
 
 # 6. Software
 This category can be thought of similarly to the Craftsmanship category for the physical competition. In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming parts, using layers, and making sure your assets are aligned properly are ways that you can illustrate to the judges that your team took the time to make a well-polished, final project that is easy for others to open and use. Strong organization of your design and attention to detail will also make working on the design easier for you and your teammates and reduce any chances for error. 
