@@ -103,8 +103,6 @@ Team Members:
 * Mohammad Zaidi
 * Jin Lai
 
-Team Members
-
 ### Under Dog
 
 **HOME**
