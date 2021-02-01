@@ -11,6 +11,8 @@ This page highlights the past winners of the SDHC.
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/ud_1.png)
 
 Team Members
+* Callen Hoguin
+* TJ Gonzales
 
 ### Under Dog
 
@@ -19,6 +21,9 @@ Team Members
 ![ud2](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/ud_2.png)
 
 Team Members
+* Megan Skoglund
+* Rebecca Ritchie
+* Elena Arca	
 
 ## Lower Division
 
@@ -29,6 +34,8 @@ Team Members
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/ld_1.png)
 
 Team Members
+* Bryce Brady
+* Seth Larue
 
 ### Under Dog
 
@@ -37,6 +44,8 @@ Team Members
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/ld_2.png)
 
 Team Members
+* Devin Wilkins
+* Samuel Chiu
 
 ### People's Choice
 
@@ -56,35 +65,64 @@ Team Members:
 
 ### Top Dog
 
+**The Green Ruffhousers: Keeping Green Pawsible**
+
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/ud_1.png)
 
 Team Members
+* Megan McHugh
+* Roel Gonzalez
+* Emmanuel Pozzer
+* Cade Osborne
 
 ### Under Dog
+
+**DOT House**
 
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/ud_2.png)
 
 Team Members
+* Andrew Tamez
+* Annabel Cook
+* Vitor Fonseca
+* Yousef Safadi
 
 ## Lower Division
 
 ### Top Dog
 
+**Ladies and the Tramp**
+
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/ld_1.png)
 
 Team Members
+* Anna Lehew
+* Adriann Oommen
+* Mathew Luong
 
 ### Under Dog
+
+**Paw Paw Land**
 
 ![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/ld_2.png)
 
 Team Members
+* Larissa Herold
+* Katherine Ross
+* Natalie Ozor
+* Philip Yuen
 
 ### People's Choice
+
+**Don't Stop Retrievin'**
 
 ![pc](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/pc.png)
 
 Team Members
+* Viviana Martinez de Eses
+* Tony Zagrhini
+* Beth Canales
+* Callie Peterson
 
 # 2019
 
