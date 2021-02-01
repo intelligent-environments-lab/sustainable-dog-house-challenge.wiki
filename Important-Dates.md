@@ -28,6 +28,10 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Where**: _meeting link to come_  <br>
 **What**: Come learn from Martin [], who has been TAing for the ARE Design Course for a few semesters, about navigating through Rhino.
 
+## March 1st, 2021 - Deadline to Register
+**Time**: 11:59 pm CST
+**What**: Deadline to register your team for the competition!
+
 ## April 7th, 2021 - Competition Day
 **Time**: 2:00 pm - 5:00 pm CST <br>
 **Where**: _meeting link to come_  <br>
