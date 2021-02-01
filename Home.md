@@ -3,6 +3,10 @@ Looking for something specific? Please use the links on the right to navigate to
 
 ![Banner](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/promo_3_cropped.jpeg)
 
+## Important Notes
+
+* Deadline to register for the 2021 SDHC is March 1st, 2021 at 11:59 pm CST
+
 ## Quick Links
 
 ### [2021 Competition Rules](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Rules-for-Virtual-Challenge)
