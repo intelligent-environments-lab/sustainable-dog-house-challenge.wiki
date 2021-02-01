@@ -1,0 +1,1 @@
+The Sustainable Dog House Challenge (SDHC) is an event hosted by the UT Chapter of ASHRAE in conjunction with the UT CAEE Department started in 2016 by the department chair at the time, Dr. Richard Corsi.
