@@ -11,6 +11,8 @@ The categories for the virtual SDHC are similar to those of the physical competi
 # 1. Sustainability
 "Sustainable" is in the name of the competition so naturally, this category is weighted heavily toward your final score. Challengers should be keeping sustainability in mind for every decision they make towards designing their dog house. There are two main subcategories within sustainability:
 
+![sustainability](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2019/pictures/promo_2_banner.heic)
+
 ### Material Selection
 For the physical competition, students are given no budget for materials so designers in the virtual competition should keep this in mind; using expensive, treated, or "rare" materials should be avoided. Instead, opt for materials that could easily be salvaged like commonly recycled materials or typical soft/hardwoods used in construction, furniture, etc. 
 
@@ -46,9 +48,15 @@ Especially in Texas, the heat can be excessive. Now imagine you're covered in fu
 The goal of the physical competition is to donate (if you choose) the dog houses you design and build to local animal shelters. Unfortunately, the shelters turn away dog houses that do not meet basic requirements. Make sure your dog house is a shelter (floor, four walls, and a ceiling) and is _raised_, meaning the floor is at least 4 inches above grade. 
 
 # 4. Creativity
-The benefit of a virtual challenge is that you are not limited by what you can find in the real world. In a physical competition, you might have a great idea that requires you to find a specific item, but finding that item might prove challenging. In a virtual space, you can _create_ that item instead. Again, be careful not to get carried away - the likelihood that you find a full-scale solar panel lying around Austin is low. 
+Teams should aim to be creative with their dog house from the design they choose to the materials and features that they construct their dog house with.
 
 ![creativity](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2018/pictures/creativity_judging_1_banner.jpeg)
+
+### Design
+Students can often be limited in the physical competition because they lack the proper tools - this won't be the case in a virtual competition. Using software to design the dog house, teams can create structures that might prove challenging (but not impossible) to build in the real world. 
+
+### Material Access
+The benefit of a virtual challenge is that you are not limited by what you can find in the Austin area. In a physical competition, you might have a great idea that requires you to find a specific item, but finding that item might prove challenging given. In a virtual space, you can _create_ that item instead. Want to repurpose a canoe? a crushed dumpster? your old storage chest? You can without even having to search (all these were used in past designs). Again, be careful not to get carried away. Make sure that whatever you are incorporating into your design _could_ be found around Austin - the likelihood that you find a full-scale solar panel lying around is low. 
 
 # 5. Healthy
 The dog house you design should be made so there is no threat to the dog's health through means of exposure to the materials and paints/varnishes.
