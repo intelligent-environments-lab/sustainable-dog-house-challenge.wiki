@@ -37,13 +37,14 @@ Team Members
 ### People's Choice
 
 **The Underdogs** <br>
+
+![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/pc.png)
+
 Team Members:
  * Troy Haliburton
  * Kristine Nguyen
  * Bruno Chiquini
  * Hagen Fritz
-
-![ud1](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/pc.png)
 
 # 2018
 
