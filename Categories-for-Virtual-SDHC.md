@@ -11,7 +11,7 @@ The categories for the virtual SDHC are similar to those of the physical competi
 # 1. Sustainability
 "Sustainable" is in the name of the competition so naturally, this category is weighted heavily toward your final score. Challengers should be keeping sustainability in mind for every decision they make towards designing their dog house. There are two main subcategories within sustainability:
 
-![sustainability](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2019/pictures/promo_2_banner.heic)
+![sustainability](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2017/pictures/sustainability_promo_banner.jpeg)
 
 ### Material Selection
 For the physical competition, students are given no budget for materials so designers in the virtual competition should keep this in mind; using expensive, treated, or "rare" materials should be avoided. Instead, opt for materials that could easily be salvaged like commonly recycled materials or typical soft/hardwoods used in construction, furniture, etc. 
