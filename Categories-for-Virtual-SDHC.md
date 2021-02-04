@@ -69,14 +69,27 @@ Using recycled materials is a great way to reduce waste, but can sometimes lead 
 ### Paints, Varnishes, and other Applications
 Dr. Liljestrand will be the first to tell you that you should never paint a newborn baby's room because the compounds that are off-gassed from the paint are potentially harmful. The same can be said for dogs. While you might be tempted to apply paints/varnishes to the final design, you might opt for a more "natural" design or at least make sure that the products you choose are _absolutely_ safe. 
 
+### Ventilation
+Cross-flow through your dog house not only cools the temperature down, but also helps remove any harmful compounds/pollutants that have built up inside. You want to make sure that even on a cold day, the dog occupying your dog house gets an adequate amount of fresh air.
+
+### Volume
+No longer are you limited by the size of the ECJ elevators used to move your dog house from the ECJ basement to the plaza. Now you can experiment with larger interior volumes. The larger the volume, the lower the average concentration of harmful compounds/pollutants will be in your space. Dr. Misztal equates this to why you don't get sick in Home Depot - even though you have a huge pile of lumber off-gassing compounds, the interior space is so large that the concentrations get diluted. 
+
 # 6. Software
-This category can be thought of similarly to the Craftsmanship category for the physical competition. In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming parts, using layers, and making sure your assets are aligned properly are ways that you can illustrate to the judges that your team took the time to make a well-polished, final project that is easy for others to open and use. Strong organization of your design and attention to detail will also make working on the design easier for you and your teammates and reduce any chances for error. 
+This category can be thought of similarly to the Craftsmanship category for the physical competition. 
+
+### Use, not Ability
+In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming part, using layers, and making sure that it is easy for others to open and use your design file. Strong organization of your design will also make working on the design easier for you and your teammates and reduce any chances for error.
+
+### Attention to Detail
+You and your team should pay close attention that you design assets are aligned properly. In addition, you might also think about adding additional components to reinforce your model, even if these might not be necessary in the virtual space. 
 
 # 7. Presentation
 The final step of the scientific method is communicating your results which is what you must do for the judges. Another way that we will be leveraging the virtual format is to have you _pre-record_ your presentation. Videos will be **due a day prior to the competition**. This way anyone who is interested can tune into your video before the day of the event and then follow-up with any questions they might have during the actual competition. The videos will also remain live for a time after the competition and used in future information sessions to give future competitors an idea of what successful designs look like.
 
 The video presentation should target each of the categories/subcategories listed above in addition to topics such as:
 - **Inspiration**: What was your team's inspiration for creating this design?
+- **Considerations**: What considerations did you have to sustainability? Structure? Comfort? Healthy? What made you choose the materials you did?
 - **Process**: How did you go about creating this design?
 - **Roadblocks**: What issues did you run into along the way and how did you or did you not overcome them?
 - **Reflection**: What did you hope to learn from this experience, what did you learn, and what do you think you would do differently in the future?
