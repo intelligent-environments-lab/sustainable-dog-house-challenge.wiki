@@ -26,7 +26,7 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Where**: https://utexas.zoom.us/j/91913155944  <br>
 **What**: Come learn from Maarten Janssens, who has been TAing for the ARE Design Course for a few semesters, about navigating through Rhino.
 
-## March 5st, 2021 - Deadline to Register
+## March 5th, 2021 - Deadline to Register
 **Time**: 11:59 pm CST <br>
 **What**: Deadline to register your team for the competition!
 
