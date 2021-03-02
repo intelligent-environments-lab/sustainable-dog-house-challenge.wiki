@@ -16,12 +16,12 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Where**: https://utexas.zoom.us/j/94908098575  <br>
 **What**: Second information session about this year's virtual SDHC! Learn about the history of the competition, what to expect, and how to participate!
 
-## March 3rd, 2021 - SketchUp Training Session
+## Wednesday March 3rd, 2021 - SketchUp Training Session
 **Time**: 7:00 pm - 7:45 pm CST <br>
 **Where**: https://utexas.zoom.us/j/97890322038 <br>
-**What**: Come learn from UT's own Dr. Gregory Brooks about the basics of SketchUp. After this session, you should be primed to tackle the majority of your design.
+**What**: Come learn from UT's own Prof. Gregory Brooks about the basics of SketchUp. After this session, you should be primed to tackle the majority of your design.
 
-## March 4th, 2021 - Rhino Training Session
+## Thursday March 4th, 2021 - Rhino Training Session
 **Time**: 7:00 pm - 7:45 pm CST <br>
 **Where**: https://utexas.zoom.us/j/91913155944  <br>
 **What**: Come learn from Maarten Janssens, who has been TAing for the ARE Design Course for a few semesters, about navigating through Rhino.
