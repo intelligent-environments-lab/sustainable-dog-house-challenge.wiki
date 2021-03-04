@@ -18,7 +18,7 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 
 ## Wednesday March 3rd, 2021 - SketchUp Training Session
 **Time**: 7:00 pm - 7:45 pm CST <br>
-**Where**: https://utexas.zoom.us/j/97890322038 <br>
+**Where**: https://us02web.zoom.us/j/85243753151?pwd=ZThLUVk3azJYVGViaWRzcVErc3paZz09 <br>
 **What**: Come learn from UT's own Prof. Gregory Brooks about the basics of SketchUp. After this session, you should be primed to tackle the majority of your design.
 
 ## Thursday March 4th, 2021 - Rhino Training Session
