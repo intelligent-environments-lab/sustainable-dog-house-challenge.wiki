@@ -102,6 +102,6 @@ Steps to use the Virtual Desktop
 
 # Troubleshooting
 If you are having issues, do _not_ contact the Sustainable Dog House Event Coordinator. Instead seek IT help from the UT CAEE department or the ITG service desk:
-> Email: service.desk@engr.utexas.edu
+> Email: service.desk@engr.utexas.edu <br>
 > Phone: 512-232-2486
 > Hours of Operation: Hours: Mon-Fri 8:00 am - 12:00 pm; 1:00 pm - 5:00 pm
