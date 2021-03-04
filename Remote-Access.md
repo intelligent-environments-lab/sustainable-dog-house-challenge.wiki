@@ -99,3 +99,9 @@ Steps to use the Virtual Desktop
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/virtual_desktops.png" alt="virtual desktops" width="800"><br>
 
 5. Once you are connected you can begin to access the software listed [here](https://www.caee.utexas.edu/students/itss/43-students/it/386-virtualdesktops)
+
+# Troubleshooting
+If you are having issues, do _not_ contact the Sustainable Dog House Event Coordinator. Instead seek IT help from the UT CAEE department or the ITG service desk:
+> Email: service.desk@engr.utexas.edu
+> Phone: 512-232-2486
+> Hours of Operation: Hours: Mon-Fri 8:00 am - 12:00 pm; 1:00 pm - 5:00 pm
