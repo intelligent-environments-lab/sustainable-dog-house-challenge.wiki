@@ -5,9 +5,7 @@ Looking for something specific? Please use the links on the right to navigate to
 
 ## Important Notes
 
-* Deadline to register for the 2021 SDHC is March 1st, 2021 at 11:59 pm CST
 * Watch the recap of the 2021 Information Session [here](https://youtu.be/enXfhn8MhRk) - **you must watch this video before registering**
-* Dates and times have been posted for the training sessions - head over to the [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates) page to check it out!
 
 ## Quick Links
 
