@@ -22,6 +22,8 @@
 
 ### [Categories](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Categories-for-Virtual-SDHC)
 
+### [Design Software Resources](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Design-Software-Resources)
+
 ### [Remote Access](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Remote-Access)
 
 ## Current Competition Information
