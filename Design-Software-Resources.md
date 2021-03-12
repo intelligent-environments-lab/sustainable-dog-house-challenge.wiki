@@ -5,12 +5,16 @@ There are many options you can use for software to design your dog house for the
 Both Professional releases of these software are available for UT students to use _free of charge_ in the Learning Resource Center (LRC) computer lab in ECJ. For information on how to access these software virtually, see the [Remote Access](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Remote-Access) page. 
 
 # SketchUp
+![sketchup](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/design_software/images/sketchup_logo.jpeg)
+
 SketchUp is a user-friendly design software that is easy to pick up even if you have no prior experience with design software. There are plenty of tutorials online and you can easily find videos related to the various tools and workflows you might be working with. Below are a few videos and channels we recommend:
 
 * [SketchUp School's Tips for Before you Get Started](https://www.youtube.com/watch?v=022dqcoi05k)
 * [TheSketchUpEssentials](https://www.youtube.com/user/SketchUpEssentials): YouTube channel that provides a wide array of SketchUp Tutorials
 
 # Rhino
+![rhino](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/design_software/images/rhino_logo.png)
+
 Rhino is a more complicated design software, but includes advanced features that SketchUp does not. We highly recommend learning how to use Rhino if you are a younger Architectural Engineering student, as the CAEE department is pivoting towards using this software. Below are some links to a few videos developed by Maarten Janssens - a seasoned Rhino user.
 
 * [Introduction to Rhino Series](https://www.youtube.com/playlist?list=PLRzeExEs4dFprpHfTs0KOZyHMXM2IT83O)
