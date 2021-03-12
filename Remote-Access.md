@@ -23,7 +23,7 @@ The application you will be installing on your computer is Cisco Anyconnect Secu
 1. Start the application Cisco Anyconnect Secure Mobility Client
 2. Enter `vpn.utexas.edu` into the connection address and click `connect`
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/cisco_start.png" alt="Cisco start" width="400"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/remote_access/images/cisco_start.png" alt="Cisco start" width="400"><br>
 
 3. Login with your UT EID, your UT EID password, and enter one of the following options for the DUO Passcode:
  * _push_: sends a notification to your smart phone via the DUO app
