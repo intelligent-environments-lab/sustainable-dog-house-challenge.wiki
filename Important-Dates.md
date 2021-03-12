@@ -30,7 +30,7 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **Time**: 11:59 pm CST <br>
 **What**: Deadline to register your team for the competition!
 
-## March 8th, 2021 - Team Check-in 1
+## ~March 8th, 2021 - Team Check-in 1~
 **What**: Event coordinator will be checking in with the teams
 
 ## March 29th, 2021 - Team Check-in 2
