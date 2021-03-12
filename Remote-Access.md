@@ -31,7 +31,7 @@ The application you will be installing on your computer is Cisco Anyconnect Secu
  * _phone_: calls your phone number (recommended)
  * _numeric passcode_: passcode to enter after choosing _sms_ or _push_
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/cisco_login.png" alt="Cisco login" width="500"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/remote_access/images/cisco_login.png" alt="Cisco login" width="500"><br>
 
 # Remote Desktop
 Use the Remote Desktop to access:
@@ -61,13 +61,13 @@ With the necessary software installed, you can begin connecting to a LRC compute
 1. Navigate to this [webpage](https://remoteaccess.labstats.com/university-of-texas-austin-caee#computer-group_1004) to access links for the LRC machines.
 2. Choose from the computers listed, click `connect`, and then click `download`.
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/lrc_download.png" alt="learning resource center" width="800"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/remote_access/images/lrc_download.png" alt="learning resource center" width="800"><br>
 
 3. Navigate to your downloads folder and click the file to start connecting
 4. Remote Desktop should automatically open
 5. Login with your UT EID and password but be sure to put "austin\" before your EID like shown below:
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/rdp_login.png" alt="remote desktop login" width="500"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/remote_access/images/rdp_login.png" alt="remote desktop login" width="500"><br>
 
 6. Assuming you entered in the correct credentials, you will begin logging into the LRC machines and can be begin to access certain software.
 
@@ -96,7 +96,7 @@ Steps to use the Virtual Desktop
   * Once the vWorkspace application is installed, it will be accessible via the Applications folder.
 4. After connecting, choose the appropriate CAEE Desktop from your available list of virtual desktops.
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/docs/remote_access/images/virtual_desktops.png" alt="virtual desktops" width="800"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/remote_access/images/virtual_desktops.png" alt="virtual desktops" width="800"><br>
 
 5. Once you are connected you can begin to access the software listed [here](https://www.caee.utexas.edu/students/itss/43-students/it/386-virtualdesktops)
 
