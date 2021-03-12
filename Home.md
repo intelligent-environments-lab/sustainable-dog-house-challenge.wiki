@@ -5,7 +5,8 @@ Looking for something specific? Please use the links on the right to navigate to
 
 ## Important Notes
 
-* Watch the recap of the 2021 Information Session [here](https://youtu.be/enXfhn8MhRk) - **you must watch this video before registering**
+* Watch the recap of the 2021 Information Session [here](https://youtu.be/enXfhn8MhRk)
+* You can find resources about design software and the recorded training session on the [Design Software Resources](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Design-Software-Resources) 
 
 ## Quick Links
 
