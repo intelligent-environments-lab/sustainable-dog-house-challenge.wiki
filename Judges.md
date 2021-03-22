@@ -12,7 +12,7 @@ Position:
 
 SDHC Involvement:
 
-* 3 years as judge in Sustainability (2017, 2018, 2019)
+     3 years as judge in Sustainability (2017, 2018, 2019)
 
 <br>
 <br>
