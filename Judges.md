@@ -6,7 +6,7 @@ Learn more about this year's esteemed judges.
 
 ### Jim Walker
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.jpg" alt="sketchup" width="150"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.jpg" alt="sketchup" width="150">
 
 Position:
 
@@ -17,7 +17,7 @@ SDHC Involvement:
 
 ### Dr. Patricia Clayton
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/patricia_clayton.jpg" alt="sketchup" width="150"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/patricia_clayton.jpg" alt="sketchup" width="150">
 
 Position:
 
@@ -37,7 +37,7 @@ SDHC Involvement:
 
 ### Dr. Atila Novoselac
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.jpg" alt="sketchup" width="150"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.jpg" alt="sketchup" width="150">
 
 Position:
 
@@ -49,7 +49,7 @@ SDHC Involvement:
 
 ### Dr. Pawel Misztal
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150">
 
 Position: UT CAEE Assistant Professor
 
@@ -76,7 +76,7 @@ SDHC Involvement:
 
 ### Gregory Brooks
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150"><br>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150">
 
 Position: UT CAEE Assistant Professor
 
