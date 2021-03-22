@@ -19,7 +19,7 @@ SDHC Involvement:
 
 # Structure
 
-### Dr. Patricia Clayton
+## Dr. Patricia Clayton
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/patricia_clayton.png" alt="tricia" align="right" width="150">
 
@@ -32,7 +32,7 @@ SDHC Involvement:
 
 <br>
 
-### Bruno Chiquini
+## Bruno Chiquini
 
 Position:
 
@@ -45,16 +45,26 @@ SDHC Involvement:
 
 # Comfort
 
-### Dr. Atila Novoselac
+## Dr. Atila Novoselac
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.png" alt="atila_novoselac" align="right" width="150">
 
-Position:
+Position: UT CAEE Professor
 
 SDHC Involvement:
 
-* 3 years as judge in Comfort (2017, 2018, and 2019) 
-* 2 years as faculty organizer (2017 and 2018)
+* 3 years as judge in Comfort (2017, 2018, 2019) 
+* 2 years as faculty organizer (2019 and 2021)
+* Prospective Judge in Comfort (2020)
+
+## Mengjia Tang
+
+Position: UT CAEE Graduate Student - BEE Concentration
+
+SDHC Involvement:
+
+* 3 years as judge in Comfort (2017, 2018, 2019) 
+* Prospective Judge in Comfort (2020)
 
 <br>
 
@@ -79,6 +89,9 @@ Position: UT CAEE Graduate Student - EWRE Concentration
 SDHC Involvement:
 * Prospective judge in Healthy (2020)
 
+<br>
+<br>
+
 # Creativity
 
 ### Dr. Blair Johnson
@@ -89,7 +102,7 @@ Position: UT CAEE Assistant Professor
 
 SDHC Involvement:
 
-* 1 years as judge in Presentation (2019)
+* 2 years as judge in Presentation (2018, 2019)
 * Prospective judge in Presentation (2020)
 
 <br>
@@ -111,8 +124,8 @@ SDHC Involvement:
 
 ### Maarten Janssens
 
-Position: UT CAEE Assistant Professor
+Position: UT Architecture Graduate Student and UT CAEE Teaching Assistant
 
 Years with SDHC:
-* 2 years as Upper Division competitor (2017 and 2018)
+* 2 years as Upper Division competitor (2017, 2018)
 * 1 year as Rhino Software Instructor (2021)
