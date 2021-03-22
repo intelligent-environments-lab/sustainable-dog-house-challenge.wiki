@@ -83,7 +83,7 @@ SDHC Involvement:
 
 ### Dr. Blair Johnson
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.png" alt="blair" align="right" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/blair_johnson.png" alt="blair" align="right" width="150">
 
 Position: UT CAEE Assistant Professor
 
@@ -98,7 +98,7 @@ SDHC Involvement:
 
 ### Gregory Brooks
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.png" alt="gergory" align="right" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/gregory_brooks.png" alt="gergory" align="right" width="150">
 
 Position: UT CAEE Assistant Professor
 
