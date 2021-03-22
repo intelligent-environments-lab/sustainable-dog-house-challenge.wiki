@@ -4,7 +4,9 @@ Learn more about this year's esteemed judges.
 
 # Sustainability
 
-_coming soon_
+### Jim Walker
+
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/design_software/images/sketchup_logo.jpeg" alt="sketchup" width="500"><br>
 
 # Structure
 
