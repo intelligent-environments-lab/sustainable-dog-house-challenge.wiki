@@ -8,44 +8,84 @@ Learn more about this year's esteemed judges.
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.jpg" alt="sketchup" width="150"><br>
 
+Position:
 
+SDHC Involvement:
+* 3 years as judge in Sustainability (2017, 2018, 2019)
 
 # Structure
 
 ### Dr. Patricia Clayton
 
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/patricia_clayton.jpg" alt="sketchup" width="150"><br>
 
+Position:
+
+SDHC Involvement: 
+* 1 year as judge (2017)
+* 1 year as faculty organizer (2021)
 
 ### Bruno Chiquini
 
+Position:
 
+SDHC Involvement:
+* 1 year as competitor and winner of the People's Choice Award Winner (2017)
+* 1 year as judge in Structure (2019)
 
 # Comfort
 
 ### Dr. Atila Novoselac
 
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.jpg" alt="sketchup" width="150"><br>
 
+Position:
+
+SDHC Involvement:
+* 3 years as judge in Comfort (2017, 2018, and 2019) 
+* 2 years as faculty organizer (2017 and 2018)
 
 # Healthy
 
 ### Dr. Pawel Misztal
 
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150"><br>
+
+Position: UT CAEE Assistant Professor
+
+SDHC Involvement:
+* Prospective judge in Healthy (2020)
 
 ### Daniel Blomdahl
 
+Position: UT CAEE Graduate Student - EWRE Concentration
 
+SDHC Involvement:
+* Prospective judge in Healthy (2020)
 
 # Creativity
 
 ### Dr. Blair Johnson
 
+Position: UT CAEE Assistant Professor
 
+SDHC Involvement:
+* Prospective judge in Healthy (2020)
 
 # Software
 
 ### Gregory Brooks
 
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.jpg" alt="sketchup" width="150"><br>
 
+Position: UT CAEE Assistant Professor
+
+SDHC Involvement:
+* 3 years as judge in Aesthetics (2017 and 2018) and Construction (2019)
 
 ### Maarten Janssens
 
+Position: UT CAEE Assistant Professor
+
+Years with SDHC:
+* 2 years as Upper Division competitor (2017 and 2018)
