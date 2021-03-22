@@ -4,13 +4,13 @@ Learn more about this year's esteemed judges.
 
 # Sustainability
 
-### Jim Walker
+## Jim Walker
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.png" alt="jim" align="right" width="150">
 
-Position:
+**Position**: UT Director of Sustainability
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 3 years as judge in Sustainability (2017, 2018, 2019)
 
@@ -23,9 +23,9 @@ SDHC Involvement:
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/patricia_clayton.png" alt="tricia" align="right" width="150">
 
-Position:
+**Position**: UT CAEE Assistant Professor
 
-SDHC Involvement: 
+**SDHC Involvement**: 
 
 * 1 year as judge (2017)
 * 1 year as faculty organizer (2021)
@@ -34,9 +34,9 @@ SDHC Involvement:
 
 ## Bruno Chiquini
 
-Position:
+**Position**: UT CAEE Alumnus and VDC Specialist with Rogers-O'Brien 
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 1 year as competitor and winner of the People's Choice Award Winner (2017)
 * 1 year as judge in Structure (2019)
@@ -49,9 +49,9 @@ SDHC Involvement:
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.png" alt="atila_novoselac" align="right" width="150">
 
-Position: UT CAEE Professor
+**Position**: UT CAEE Professor
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 3 years as judge in Comfort (2017, 2018, 2019) 
 * 2 years as faculty organizer (2019 and 2021)
@@ -59,9 +59,9 @@ SDHC Involvement:
 
 ## Mengjia Tang
 
-Position: UT CAEE Graduate Student - BEE Concentration
+**Position**: UT CAEE Graduate Student - BEE Concentration
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 3 years as judge in Comfort (2017, 2018, 2019) 
 * Prospective Judge in Comfort (2020)
@@ -70,23 +70,25 @@ SDHC Involvement:
 
 # Healthy
 
-### Dr. Pawel Misztal
+## Dr. Pawel Misztal
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/pawel_mizstal.png" alt="pawel" align="right" width="150">
 
-Position: UT CAEE Assistant Professor
+**Position**: UT CAEE Assistant Professor
 
-SDHC Involvement:
+**SDHC Involvement**:
+
 * Prospective judge in Healthy (2020)
 
 <br>
 <br>
 
-### Daniel Blomdahl
+## Daniel Blomdahl
 
-Position: UT CAEE Graduate Student - EWRE Concentration
+**Position**: UT CAEE Graduate Student - EWRE Concentration
 
-SDHC Involvement:
+**SDHC Involvement**:
+
 * Prospective judge in Healthy (2020)
 
 <br>
@@ -94,13 +96,13 @@ SDHC Involvement:
 
 # Creativity
 
-### Dr. Blair Johnson
+## Dr. Blair Johnson
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/blair_johnson.png" alt="blair" align="right" width="150">
 
-Position: UT CAEE Assistant Professor
+**Position**: UT CAEE Assistant Professor
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 2 years as judge in Presentation (2018, 2019)
 * Prospective judge in Presentation (2020)
@@ -109,23 +111,23 @@ SDHC Involvement:
 
 # Software
 
-### Gregory Brooks
+## Gregory Brooks
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/gregory_brooks.png" alt="gergory" align="right" width="150">
 
-Position: UT CAEE Assistant Professor
+**Position**: UT CAEE Associate Professor of Practice
 
-SDHC Involvement:
+**SDHC Involvement**:
 
 * 3 years as judge in Aesthetics (2017 and 2018) and Construction (2019)
 * 1 year as SketchUp Software Instructor (2021)
 
 <br>
 
-### Maarten Janssens
+## Maarten Janssens
 
-Position: UT Architecture Graduate Student and UT CAEE Teaching Assistant
+**Position**: UT Architecture Graduate Student and UT CAEE Teaching Assistant
 
-Years with SDHC:
+**SDHC Involvement**:
 * 2 years as Upper Division competitor (2017, 2018)
 * 1 year as Rhino Software Instructor (2021)
