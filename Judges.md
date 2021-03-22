@@ -13,6 +13,8 @@ Position:
 SDHC Involvement:
 * 3 years as judge in Sustainability (2017, 2018, 2019)
 
+<br>
+
 # Structure
 
 ### Dr. Patricia Clayton
