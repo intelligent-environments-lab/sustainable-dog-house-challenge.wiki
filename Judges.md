@@ -6,7 +6,7 @@ Learn more about this year's esteemed judges.
 
 ### Jim Walker
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.jpg" alt="sketchup" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/jim_walker.jpg" alt="jim_walker" align="left" width="150">
 
 Position:
 
