@@ -8,24 +8,44 @@ Learn more about this year's esteemed judges.
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/design_software/images/sketchup_logo.jpeg" alt="sketchup" width="500"><br>
 
+
+
 # Structure
 
-_coming soon_
+### Dr. Patricia Clayton
+
+
+
+### Bruno Chiquini
+
+
 
 # Comfort
 
-_coming soon_
+### Dr. Atila Novoselac
+
+
 
 # Healthy
 
-_coming soon_
+### Dr. Pawel Misztal
+
+
+### Daniel Blomdahl
+
+
 
 # Creativity
 
-_coming soon_
+### Dr. Blair Johnson
+
+
 
 # Software
 
-# Presentation
+### Gregory Brooks
 
-_coming soon_
+
+
+### Maarten Janssens
+
