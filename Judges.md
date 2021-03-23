@@ -34,6 +34,8 @@ Learn more about this year's esteemed judges.
 
 ## Bruno Chiquini
 
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/bruno_chiquini.png" alt="tricia" align="right" width="150">
+
 **Position**: UT CAEE Alumnus and VDC Specialist with Rogers-O'Brien 
 
 **SDHC Involvement**:
