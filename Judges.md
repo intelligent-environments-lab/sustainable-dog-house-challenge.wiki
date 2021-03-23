@@ -34,7 +34,7 @@ Learn more about this year's esteemed judges.
 
 ## Bruno Chiquini
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/bruno_chiquini.png" alt="tricia" align="right" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/bruno_chiquini.png" alt="bruno" align="right" width="150">
 
 **Position**: UT CAEE Alumnus and VDC Specialist with Rogers-O'Brien 
 
@@ -49,7 +49,7 @@ Learn more about this year's esteemed judges.
 
 ## Dr. Atila Novoselac
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.png" alt="atila_novoselac" align="right" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/atila_novoselac.png" alt="atila" align="right" width="150">
 
 **Position**: UT CAEE Professor
 
@@ -115,7 +115,7 @@ Learn more about this year's esteemed judges.
 
 ## Gregory Brooks
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/gregory_brooks.png" alt="gergory" align="right" width="150">
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/profiles/gregory_brooks.png" alt="gregory" align="right" width="150">
 
 **Position**: UT CAEE Associate Professor of Practice
 
