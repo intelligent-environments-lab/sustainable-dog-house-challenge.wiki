@@ -40,7 +40,7 @@ Learn more about this year's esteemed judges.
 
 **SDHC Involvement**:
 
-* 1 year as competitor and winner of the People's Choice Award Winner (2017)
+* 1 year as competitor and winner of the People's Choice Award (2017)
 * 1 year as judge in Structure (2019)
 
 <br>
