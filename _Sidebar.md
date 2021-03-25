@@ -26,7 +26,7 @@
 
 ### [Remote Access](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Remote-Access)
 
-### [Presentation Guidelines]()
+### [Material Submission Guidelines](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Material-Submission-Guidelines)
 
 ## Current Competition Information
 
