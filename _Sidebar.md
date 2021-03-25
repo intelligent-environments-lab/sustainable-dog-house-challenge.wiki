@@ -26,6 +26,8 @@
 
 ### [Remote Access](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Remote-Access)
 
+### [Presentation Guidelines]()
+
 ## Current Competition Information
 
 ### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates)
