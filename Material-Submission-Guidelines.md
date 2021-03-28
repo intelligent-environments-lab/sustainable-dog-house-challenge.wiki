@@ -22,6 +22,23 @@ Please be sure that each of your team members is included in some form in the vi
 
 # Event Poster
 
+You can find some examples for poster ideas [here](). We provide an example poster below to help get you started:
+
+![mock_poster](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2021/information/mockups/mock_poster.png).
+
+For the posters, you **must** include these elements:
+1. Team name
+2. Team members
+3. Division (lower or upper)
+3. Static images of your dog house 
+4. Considerations for each judging criteria: sustainability, structure, creativity, comfort, healthy, and some aspect of the software.
+
+Other than that, you are free to design the poster however you see fit!
+
 # Design File(s)
+
+We also ask that you submit all _final_ design files so the Software judges may review your submission. You can send all files to the event coordinator (hagenfritz@utexas.edu) and they will distribute them to the appropriate judges. **Please use the following file format when submitting** with the appropriate information included in the brackets <>:
+
+> <team name>_<lower/upper>_<year>.ext
 
 # Material Submission Timeline
