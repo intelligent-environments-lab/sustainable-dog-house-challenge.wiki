@@ -39,7 +39,7 @@ Other than that, you are free to design the poster however you see fit!
 
 We also ask that you submit all _final_ design files so the Software judges may review your submission. You can send all files to the event coordinator (hagenfritz@utexas.edu) and they will distribute them to the appropriate judges. **Please use the following file format when submitting** with the appropriate information included in the square brackets:
 
-> [team name]_[lower/upper]_[year].ext
+> [team name]-[lower/upper]-[year].ext
 
 # Material Submission Timeline
 
