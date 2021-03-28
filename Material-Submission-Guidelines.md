@@ -24,7 +24,7 @@ Please be sure that each of your team members is included in some form in the vi
 
 You can find some examples for poster ideas [here](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/tree/main/2021/information/mockups). We provide an example poster below to help get you started:
 
-![mock_poster](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2021/information/mockups/mock_poster.png).
+![mock_poster](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/2021/information/mockups/mock_poster.png)
 
 For the posters, you **must** include these elements:
 1. Team name
