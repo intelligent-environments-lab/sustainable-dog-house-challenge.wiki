@@ -17,6 +17,17 @@ Learn more about this year's esteemed judges.
 <br>
 <br>
 
+## Kingsley Nweye
+
+**Position**: UT CAEE Graduate Student - BEE Concentration
+
+**SDHC Involvement**:
+
+* First-time Judge!
+
+<br>
+<br>
+
 # Structure
 
 ## Dr. Patricia Clayton
@@ -110,6 +121,14 @@ Learn more about this year's esteemed judges.
 * Prospective judge in Presentation (2020)
 
 <br>
+
+## Arefe Ghazi
+
+**Position**: UT CAEE Graduate Student - EWRE Concentration
+
+**SDHC Involvement**:
+
+* First-time judge!
 
 # Software
 
