@@ -1,4 +1,5 @@
-### 12:00 pm - 12:45 pm CDT: Team Check-In
+### 12:00 pm - 12:45 pm CDT
+_Team Check-In_
 
 ### 1:00 pm CDT: Event Start
 
