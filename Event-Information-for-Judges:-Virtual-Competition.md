@@ -48,10 +48,10 @@ You can interact with objects that glow yellow as you approach. Press the `X` ke
 
 <img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/interaction.gif" width="720"/>
 
-### Judges Area
-There is one area we have designated as the Judges Area inside the building and to the right (approximately where the EERC building would be). There is no way of preventing non-judges from entering, but you can go here to discuss in private with your co-judge or to simply take a break if you need to. 
+### Judges Room
+There is one room designated for the judges the building and to the right (approximately where the EERC building would be). There is no way of preventing non-judges from entering, but you can go here to discuss in private with your co-judge or to simply take a break if you need to. 
 
-<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/judges_area.gif" width="720"/>
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/judges_room.gif" width="720"/>
 
 # Thank you!
 We could not do this competition without you so we thank you very much for your willingness to help out!
