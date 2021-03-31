@@ -32,4 +32,6 @@
 
 ### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates)
 
+### [Schedule](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Current-Competition-Schedule)
+
 ### [Judges](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Judges)
