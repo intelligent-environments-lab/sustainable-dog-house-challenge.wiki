@@ -24,7 +24,7 @@ As a judge, we **require** you to put "(judge)" behind your name so that teams (
 ### Movement
 To move around the gather.town space, simply use the arrow keys on your keyboard to move in the direction of the arrow. You can also use the `W`, `A`, `S`, and `D` keys to move around if you are a true gamer. 
 
-![movement]()
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/movement.gif" width="720"/>
 
 ### Interacting with Others
 When you approach others, your audio and video will fade in and, as you walk away, the audio and video will fade out. 
