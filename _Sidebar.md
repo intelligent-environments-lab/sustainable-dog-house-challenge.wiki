@@ -28,7 +28,7 @@
 
 ### [Material Submission Guidelines](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Material-Submission-Guidelines)
 
-### [Event Info: Participant](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Event-Information-for-Teams:-Virtual-Competition)
+### [Event Info: Teams](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Event-Information-for-Teams:-Virtual-Competition)
 
 ### [Event Info: Judge](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Event-Information-for-Judges:-Virtual-Competition)
 
