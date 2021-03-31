@@ -16,7 +16,7 @@ Gather.town is the platform that we will be using to host the virtual event. You
 ### Joining the Space
 When you join the space, you have the option of including your audio and video in addition to editing your avatar's name and appearance. Once in the space, you can also toggle your audio and video on and off by clicking the respective icons. 
 
-![entering]()
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/entering.gif" width="720"/>
 
 #### A Note on Names
 As a judge, we **require** you to put "(judge)" behind your name so that teams (as well as other patrons) know that you are there to judge them in a certain category. 
@@ -38,7 +38,7 @@ There are some areas that are "Private Spaces" meaning when you enter them, you 
 
 You will know you have entered a private space, because the area outside of the space will fade slightly in color. 
 
-![private_spaces]()
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/private_spaces.gif" width="720"/>
 
 #### Spotlight
 There is one "Spotlight" square in the main area on the stage. Stepping onto this tile will broadcast your audio and video (if they are on) to everyone in the same space. We are using this tile to make general announcements and the announcement of the winner. You should try to avoid this tile unless you really have something you want to tell everyone.
@@ -46,12 +46,12 @@ There is one "Spotlight" square in the main area on the stage. Stepping onto thi
 ### Interacting with Objects
 You can interact with objects that glow yellow as you approach. Press the `X` key on your keyboard to interact with the object. When you are done, you can press `esc` on your keyboard or click the small "x" icon at the top-right of the window that pops up. 
 
-![interaction]()
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/interaction.gif" width="720"/>
 
 ### Judges Area
 There is one area we have designated as the Judges Area inside the building and to the right (approximately where the EERC building would be). There is no way of preventing non-judges from entering, but you can go here to discuss in private with your co-judge or to simply take a break if you need to. 
 
-![judges_area]()
+<img src="https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/blob/main/wiki/using_gather/judges_area.gif" width="720"/>
 
 # Thank you!
 We could not do this competition without you so we thank you very much for your willingness to help out!
