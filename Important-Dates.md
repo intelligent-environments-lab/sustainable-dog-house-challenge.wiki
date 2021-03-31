@@ -33,7 +33,7 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 ## ~March 8th, 2021 - Team Check-in 1~
 **What**: Event coordinator will be checking in with the teams
 
-## Monday, March 29th, 2021 - Team Check-in 2
+## ~Monday, March 29th, 2021 - Team Check-in 2~
 **What**: Event coordinator will be checking in with the teams
 
 ## Monday, April 5th, 2021 - Video Presentation DUE
