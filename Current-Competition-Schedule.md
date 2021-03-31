@@ -1,3 +1,5 @@
+# Day of Event: Wednesday April 7th, 2021
+
 ### 12:00 pm - 12:45 pm CDT
 _Team Check-In_
 
