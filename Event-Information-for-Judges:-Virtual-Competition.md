@@ -18,6 +18,14 @@ When you join the space, you have the option of including your audio and video i
 
 ![entering]()
 
+#### A Note on Names
+As a judge, we **require** you to put "(judge)" behind your name so that teams (as well as other patrons) know that you are there to judge them in a certain category. 
+
+### Movement
+To move around the gather.town space, simply use the arrow keys on your keyboard to move in the direction of the arrow. You can also use the `W`, `A`, `S`, and `D` keys to move around if you are a true gamer. 
+
+![movement]()
+
 ### Interacting with Others
 When you approach others, your audio and video will fade in and, as you walk away, the audio and video will fade out. 
 
@@ -34,14 +42,6 @@ You will know you have entered a private space, because the area outside of the 
 
 #### Spotlight
 There is one "Spotlight" square in the main area on the stage. Stepping onto this tile will broadcast your audio and video (if they are on) to everyone in the same space. We are using this tile to make general announcements and the announcement of the winner. You should try to avoid this tile unless you really have something you want to tell everyone.
-
-#### A Note on Names
-As a judge, we **require** you to put "(judge)" behind your name so that teams (as well as other patrons) know that you are there to judge them in a certain category. 
-
-### Movement
-To move around the gather.town space, simply use the arrow keys on your keyboard to move in the direction of the arrow. You can also use the `W`, `A`, `S`, and `D` keys to move around if you are a true gamer. 
-
-![movement]()
 
 ### Interacting with Objects
 You can interact with objects that glow yellow as you approach. Press the `X` key on your keyboard to interact with the object. When you are done, you can press `esc` on your keyboard or click the small "x" icon at the top-right of the window that pops up. 
