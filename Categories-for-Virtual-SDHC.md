@@ -79,7 +79,7 @@ No longer are you limited by the size of the ECJ elevators used to move your dog
 This category can be thought of similarly to the Craftsmanship category for the physical competition. 
 
 ### Use, not Ability
-In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming part, using layers, and making sure that it is easy for others to open and use your design file. Strong organization of your design will also make working on the design easier for you and your teammates and reduce any chances for error.
+In this category, your team will **not** be judged for their knowledge of the software, but rather the way that they manage the design within the software. Naming parts, using layers, and making sure that it is easy for others to open and use your design file. Strong organization of your design will also make working on the design easier for you and your teammates and reduce any chances for error.
 
 ### Attention to Detail
 You and your team should pay close attention that you design assets are aligned properly. In addition, you might also think about adding additional components to reinforce your model, even if these might not be necessary in the virtual space. 
