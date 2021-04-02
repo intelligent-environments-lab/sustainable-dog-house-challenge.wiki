@@ -67,7 +67,7 @@ The dog house you design should be made so there is no threat to the dog's healt
 Using recycled materials is a great way to reduce waste, but can sometimes lead to using materials that might be unhealthy for the dog to be near. You also have to consider that dogs will lick, bite, and eat things that [most] humans would not. Make sure that the materials you use and any additional, creative features you include do not put the dog's health at risk. 
 
 ### Paints, Varnishes, and other Applications
-Dr. Liljestrand will be the first to tell you that you should never paint a newborn baby's room because the compounds that are off-gassed from the paint are potentially harmful. The same can be said for dogs. While you might be tempted to apply paints/varnishes to the final design, you might opt for a more "natural" design or at least make sure that the products you choose are _absolutely_ safe. 
+While you might be tempted to apply paints/varnishes to the final design, you might opt for a more "natural" design or at least make sure that the products you choose are _absolutely_ safe. 
 
 ### Ventilation
 Cross-flow through your dog house not only cools the temperature down, but also helps remove any harmful compounds/pollutants that have built up inside. You want to make sure that even on a cold day, the dog occupying your dog house gets an adequate amount of fresh air.
