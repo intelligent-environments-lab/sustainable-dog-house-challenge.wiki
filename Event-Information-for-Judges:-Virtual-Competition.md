@@ -6,7 +6,7 @@ This document will help get the judges up to speed with important aspects of the
 You will use the Judging Form provided to you by the competition organizer to score your respective category. 
 
 ### Scoring Assigned Video Presentations
-Each judge will be assigned two video presentations to watch and score. Please use the `Presentation` category in the Judging Form to evaluate the team's video presentation. 
+Each judge will be assigned two video presentations to watch and score. Please use the `Video` category in the Judging Form to evaluate the team's video presentation. 
 
 # Navigating Gather.Town
 Gather.town is the platform that we will be using to host the virtual event. You can walk around some demo spaces provided on the company's [website](https://gather.town) to learn more about how to navigate through spaces or read below for some instructions. The company also provides some [helpful documentation](https://support.gather.town/help) if you are having some issues. 
