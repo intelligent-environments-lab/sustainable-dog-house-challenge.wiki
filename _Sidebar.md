@@ -34,7 +34,7 @@
 
 ## Current Competition Information
 
-### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Important-Dates)
+### [Important Dates](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Current-Competition-Important-Dates)
 
 ### [Schedule](https://github.com/intelligent-environments-lab/sustainable-dog-house-challenge/wiki/Current-Competition-Schedule)
 
