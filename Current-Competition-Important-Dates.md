@@ -37,10 +37,10 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 **What**: Event coordinator will be checking in with the teams
 
 ## ~Monday, April 5th, 2021 - Video Presentation DUE~
-**Time**: 11:59 pm CST <br>
+**Time**: 11:59 pm CDT <br>
 **What**: Teams must submit their video presentations of their design by midnight to hagenfritz@utexas.edu
 
 ## Wednesday, April 7th, 2021 - Competition Day
-**Time**: 1:00 pm - 5:00 pm CST <br>
+**Time**: 1:00 pm - 5:00 pm CDT <br>
 **Where**: [Event Space](https://tinyurl.com/vSDHC21)  <br>
 **What**: The day we have all been waiting for! Come "walk" around the virtual space, meet the teams, see the designs, and learn who wins it all!
