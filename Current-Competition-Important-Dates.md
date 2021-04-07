@@ -42,5 +42,5 @@ The 5th installment of the SDHC takes place during the 2020-2021 academic year a
 
 ## Wednesday, April 7th, 2021 - Competition Day
 **Time**: 2:00 pm - 5:00 pm CST <br>
-**Where**: _meeting link to come_  <br>
+**Where**: tinyurl.com/vSDHC21  <br>
 **What**: The day we have all been waiting for! Come "walk" around the virtual space, meet the teams, see the designs, and learn who wins it all!
